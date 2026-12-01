@@ -27,13 +27,19 @@ h1{
     flex-grow: 1;
     object-fit: cover;
     opacity: 8;
-    transition: 3s ease-in;
-    border: 5px solid #FF7F27;
+    border: 1px solid #FF7F27;
 }
 .imagenes img:hover{
     width: 20%;
     opacity: 1;
-    filter: contrast(120%);
+}
+.imagenes > span{
+    position: absolute;
+    transform: translate(10px, 50%);
+    width: 40%;
+    font-size: xxx-large ;
+    font-family: 'akaya';
+    color: brown;
 }
 .instructions{
     height: 30rem;
