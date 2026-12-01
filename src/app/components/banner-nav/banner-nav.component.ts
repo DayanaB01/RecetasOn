@@ -10,4 +10,14 @@ export class BannerNavComponent {
 
   servicio = inject(UsersService);
 
+  menuOpen = false; 
+
+  menuToggle(){
+      this.menuOpen = !this.menuOpen;
+  }
+
+  closeMenu(){
+    this.menuOpen=false;
+  }
+
 }

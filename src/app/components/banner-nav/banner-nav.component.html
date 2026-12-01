@@ -1,15 +1,18 @@
 <div class="general">
-    <div class="white">
-        <h1>RECETAS ON</h1>
-      </div>
-      <div class="orange">
-        <div class="contenido">
-          <button type="button" routerLink="/inicio">Inicio</button>
-          <button  type="button" routerLink="/recetario">Recetario</button>
-          <button *ngIf="!servicio.islogin()" type="button" routerLink="/registro">Registrarse/Iniciar sesion</button>
-          <button *ngIf="servicio.islogin()" routerLink="/verlista">Mis recetas</button>
-          <button *ngIf="servicio.islogin()" routerLink="/postres">Mis postres</button>
-          <button *ngIf="servicio.islogin()" routerLink="/perfil">Mi perfil</button>
-        </div>
-    </div>
+    <a routerLink="/inicio" class="logo">
+      <h1>RECETAS ON</h1>
+      <span>Tu recetario dígital</span>
+    </a>
+    <button class="menu" (click)="menuToggle()" [attr.aria-expanded]="menuOpen">
+      <span>{{menuOpen ? 'X' : '🍔'}}</span>
+    </button>
+  <nav [class.open]="menuOpen" class="orange">
+    <button type="button" routerLink="/inicio" routerLinkActive="active">Inicio</button>
+    <button type="button" routerLink="/recetario" routerLinkActive="active">Recetario</button>
+    <button *ngIf="!servicio.islogin()" type="button" routerLink="/registro"
+      routerLinkActive="active">Registrarse/Iniciar sesion</button>
+    <button *ngIf="servicio.islogin()" routerLink="/verlista">Mis recetas</button>
+    <button *ngIf="servicio.islogin()" routerLink="/postres">Mis postres</button>
+    <button *ngIf="servicio.islogin()" routerLink="/perfil">Mi perfil</button>
+  </nav>
 </div>

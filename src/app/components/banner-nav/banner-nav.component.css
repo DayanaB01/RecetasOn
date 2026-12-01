@@ -3,71 +3,107 @@
     src: url('../../../assets/fonts/AkayaTelivigala-Regular.ttf');
 }
 .general{
-border: 6px solid #FF7F27;
-background: #FF7F27;
-display: grid;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    background: #F8F5EF;
+    position: relative;
+    z-index: 1000;
+
 grid-template-columns: auto auto;
 margin-bottom: 1%;
 }
-.white{
-    background: #ffffff;
-    border-radius: 0px 0px 100px 0px;
-    width: 70%;
-}
-.white img{
-    width: 15%;
-    height: 95%;
-    margin-left: 8%;
-}
-.orange{
-    background: #FF7F27;
+.logo{
     display: flex;
-    justify-content: center;
-    align-content: center;
-    flex-wrap: wrap;
-}
-.white h1{
-    color: #FF7F27;
-    text-align: center;
-}
-main{
-    max-width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
-    gap: 40px;
-}
-.mainI{
-    max-width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
-    gap: 40px;
-    margin-top: 2%;
-}
-h1{
-    font-family: akaya;
-    color: #ffffff;
-}
-.contenido{
-    width: 80%;
-    display: flex;
-    justify-content: space-evenly;
     align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    flex-direction: column;
 }
 
-.contenido button{
-    background: #ffffff;
-    border: 1px orange solid;
-    border-radius: 10px;
-    text-decoration-line: none;
-    color: #C96F01;
+h1,span{
+    color: #000;
+    font-family: 'akaya';
+    font-size: 24px;
+}
+.orange{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.orange > button{
+    color: #302923;
+    transition: color 0.3s;
     font-family: 'akaya';
     font-size: large;
     cursor: pointer;
+    border: 0px;
+    background-color: #F8F5EF;
+}
+.orange > button:hover{
+    color: #C96F01;
+}
+.orange::after{
+    background-color: #C96F01;
+    color: #F8F5EF;
 }
 
-.contenido button::before{
-    color: #000000;
+.menu{
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #263c2b;
+    cursor: pointer;
 }
 
+@media (max-width: 768px){
+    .general{
+        padding: 14px 20px;
+    }
+
+    .menu{
+        display: block;
+    }
+    .orange{
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        background: #F8F5EF;
+        padding: 0 20px;
+
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+
+        transition:
+            max-height 0.35s ease,
+            opacity 0.25s ease,
+            padding  0.3s ease;
+    }
+
+    .orange.open{
+        max-height: 500px;
+        opacity: 1;
+        padding: 20px;
+        width: stretch;
+    }
+
+    .orange > button{
+        padding: 14px 5px;
+        border-bottom: 1px solid #e8dfd3;
+    }
+
+
+}
