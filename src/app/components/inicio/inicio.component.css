@@ -35,7 +35,7 @@ h1{
 }
 .imagenes > span{
     position: absolute;
-    transform: translate(10px, 50%);
+    transform: translate(10px, 10%);
     width: 40%;
     font-size: xxx-large ;
     font-family: 'akaya';
@@ -78,3 +78,16 @@ article, h5, p{
     font-family: 'akaya';
     font-size: x-large;
 }
+
+@media(max-width: 900px ){
+.imagenes span{
+    font-size: xx-large;
+}
+}
+
+@media(max-width: 500px){
+.imagenes span{
+    font-size: medium;
+}
+}
+
