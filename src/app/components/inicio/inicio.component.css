@@ -46,6 +46,27 @@ h1{
     display: grid;
     grid-template-columns:repeat(3, 1fr);
 }
+.boxs{
+    display: grid;
+    grid-template-columns: repeat(5, 0.5fr);
+    border: 1px double red;
+}
+.card{
+    width: 25%;
+    border-radius: 10px;
+    border: 6px solid #F8F5EF;
+}
+
+.card span{
+    position: absolute;
+}
+
+.card img{
+    flex-grow: 2;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px;
+}
 article{
     /* border: 1px solid violet; */
     padding: 5%;

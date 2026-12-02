@@ -7,8 +7,14 @@
     <img src="https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Receta">
   </section>
   <div class="intro">
+    <div class="boxs">
+      <div class="card" *ngFor="let i of publicar">
+        <span>{{i.category}}</span>
+        <img src="https://images.pexels.com/photos/262959/pexels-photo-262959.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+      </div>
+    </div>
 
-      <h5>COCINA CON AMOR</h5>
+      <!-- <h5>COCINA CON AMOR</h5>
       <p>Cocinar procede del latín coquin~are, que significa 
         cocina o lugar donde se hace fuego o guisa. Está vinculado a 
         la raíz indoeuropea pekw que significa cocer- madurar. Y si, tal vez 
@@ -17,7 +23,7 @@
         saber lo que le gusta a quienes le cocinas, todas  las historias que hay
         detrás de cada comida, reunión, fiesta, alegrías y tristeza. Cocinar es
         un arte, es una expresión. Así que aquí no guardamos recetas para cocinar, 
-        guardamos expresiones. </p>
+        guardamos expresiones. </p> -->
 
   </div>
   <section class="instructions">
@@ -54,27 +60,8 @@
       </P>
     </article>
   </section>
-  <!-- <main>
-    <section class="form">
-      <app-new-form></app-new-form>
-    </section>
-    <section class="list">
-      <app-list></app-list>
-    </section>
-  </main> -->
-  <!-- <div class="separator">
-    <h1>POSTRES</h1>
-  </div>
-  <div class="mainI">
-    <section class="form-sweet">
-      <app-new-sweet></app-new-sweet>
-    </section>
-    <section class="list-sweet">
-      <app-list-sweet></app-list-sweet>
-    </section>
-  </div> -->
-  <div class="foot">
-    
+
+  <div class="foot">    
     <app-footer></app-footer>
   </div>
   

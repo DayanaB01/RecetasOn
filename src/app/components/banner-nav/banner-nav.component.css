@@ -27,6 +27,12 @@ h1,span{
     font-family: 'akaya';
     font-size: 24px;
 }
+
+/* Crema#F8F5EF
+Naranja#FF7A24
+Verde#253D2C
+Blanco#FFFFFF
+Texto#302923 */
 .orange{
     display: flex;
     align-items: center;
