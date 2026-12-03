@@ -1,11 +1,9 @@
 <section class="imagenes">
     <span>Crea, edita y guarda tus recetas caseras, postres, 
     ensaladas y platos fuertes de forma segura, ordenada y siempre a la mano.</span>
-    <!-- <img src="https://images.pexels.com/photos/262959/pexels-photo-262959.jpeg?auto=compress&cs=tinysrgb&w=600" alt="receta">
-    <img src="https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Receta">
-    <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Receta"> -->
     <img src="https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Receta">
   </section>
+<section class="intro">
   <div class="cardsIntro">
     <div class="boxs">
       <div class="card" *ngFor="let i of options">
@@ -13,19 +11,8 @@
         <img src="{{i.imagen}}" alt="">
       </div>
     </div>
-
-      <!-- <h5>COCINA CON AMOR</h5>
-      <p>Cocinar procede del latín coquin~are, que significa 
-        cocina o lugar donde se hace fuego o guisa. Está vinculado a 
-        la raíz indoeuropea pekw que significa cocer- madurar. Y si, tal vez 
-        teóricamente no se conecta con lo que hay detrás de la palabra, pero 
-        … cocinar no solo es conocer alimentos y como prepararlos, también es 
-        saber lo que le gusta a quienes le cocinas, todas  las historias que hay
-        detrás de cada comida, reunión, fiesta, alegrías y tristeza. Cocinar es
-        un arte, es una expresión. Así que aquí no guardamos recetas para cocinar, 
-        guardamos expresiones. </p> -->
-
   </div>
+</section>
 
   <section class="topRecipes">
     <h3>Aqui encontrarás recetas como: </h3>
@@ -39,6 +26,20 @@
         <span>{{i.descripcion}}</span>
       </div>
     </div>
+    </div>
+  </section>
+
+  <section class="info">
+    <div class="cardInfo">
+      <h1>Más que recetas, momentos para compartir...</h1>
+      <p>
+        Cocinar procede del latín coquinare, que significa 
+        cocina o lugar donde se hace fuego o guisa. Y si, tal vez 
+        teóricamente no se conecta con lo que hay detrás de la palabra, pero 
+        … cocinar no solo es prepararlos, también son todas  las historias que hay
+        detrás de cada comida. Así que aquí no guardamos recetas para cocinar, 
+        guardamos expresiones de <b>AMOR</b>.
+      </p>
     </div>
   </section>
 
