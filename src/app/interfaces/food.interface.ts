@@ -1,0 +1,10 @@
+export default interface Food{
+    id?: string;
+    title: string;
+    ingredients: string;
+    process: string;
+    autor: string;
+    category: string;
+    public: string;
+    description: string;
+}

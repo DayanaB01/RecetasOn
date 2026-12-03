@@ -3,6 +3,7 @@ import { Firestore, collectionData } from '@angular/fire/firestore';
 import Sweet from '../interfaces/sweet.interface';
 import { addDoc, collection, deleteDoc, doc, updateDoc } from 'firebase/firestore';
 import { Observable } from 'rxjs';
+import Food from '../interfaces/food.interface';
 
 @Injectable({
   providedIn: 'root'
@@ -21,9 +22,9 @@ export class SweetsService {
     return updateDoc(sweetRef, sweet);
   }
 
-  getSweets(): Observable<Sweet[]>{
+  getSweets(): Observable<Food[]>{
     const sweetRef = collection(this.firestore, 'sweets');
-    return collectionData(sweetRef,{idField:'id'}) as Observable<Sweet[]>;
+    return collectionData(sweetRef,{idField:'id'}) as Observable<Food[]>;
   }
 
   deleteSweet(sweet: Sweet){

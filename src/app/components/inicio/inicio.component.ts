@@ -1,6 +1,4 @@
 import { Component } from '@angular/core';
-import Place from 'src/app/interfaces/place.interface';
-import { RecetarioService } from 'src/app/services/recetario.service';
 
 @Component({
   selector: 'app-inicio',
@@ -8,23 +6,17 @@ import { RecetarioService } from 'src/app/services/recetario.service';
   styleUrls: ['./inicio.component.css']
 })
 export class InicioComponent {
-  publicar: Place[];
 
-  constructor(private recetarioService: RecetarioService){
-    this.publicar = [{
-      title: 'Prueba de sitio',
-      ingredients: '321',
-      process: '-3',
-      autor: 'NN',
-      category:'opcional',
-      public: '',
-      description: 'comentario'
-    }]
-  }
+  constructor( ){}
+
+  options= [{titulo:'Desayunos', imagen:'https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=600'},
+    {titulo:'Almuerzos',imagen:'https://images.pexels.com/photos/262959/pexels-photo-262959.jpeg?auto=compress&cs=tinysrgb&w=600'},
+    {titulo:'Cenas',imagen: 'https://images.pexels.com/photos/29699526/pexels-photo-29699526.jpeg'},
+    {titulo:'Postres',imagen: 'https://images.pexels.com/photos/1055271/pexels-photo-1055271.jpeg'},
+    {titulo:'Saludables',imagen:'https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg?auto=compress&cs=tinysrgb&w=600'}];
 
   ngOnInit(): void{
-    this.recetarioService.getRecetas().subscribe(z=>{
-      this.publicar = z.filter((x)=>x.public == 'Publicar')
-    });
+    
   }
+
 }

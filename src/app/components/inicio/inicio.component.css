@@ -27,7 +27,6 @@ h1{
     flex-grow: 1;
     object-fit: cover;
     opacity: 8;
-    border: 1px solid #FF7F27;
 }
 .imagenes img:hover{
     width: 20%;
@@ -46,19 +45,26 @@ h1{
     display: grid;
     grid-template-columns:repeat(3, 1fr);
 }
+.cardsIntro{
+    margin-top: 5%;
+}
 .boxs{
     display: grid;
     grid-template-columns: repeat(5, 0.5fr);
-    border: 1px double red;
+    background-color: #F8F5EF;
+    height: stretch;
 }
 .card{
-    width: 25%;
+    width: 80%;
     border-radius: 10px;
     border: 6px solid #F8F5EF;
 }
 
 .card span{
     position: absolute;
+    font-size: x-large;
+    font-family: 'akaya';
+    color: #FF7A24;
 }
 
 .card img{
@@ -66,6 +72,7 @@ h1{
     object-fit: cover;
     width: 100%;
     border-radius: 10px;
+    height: stretch;
 }
 article{
     /* border: 1px solid violet; */
@@ -88,6 +95,18 @@ article, h5, p{
 @media(max-width: 500px){
 .imagenes span{
     font-size: medium;
+}
+.boxs{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.cardsIntro{
+    height: max-content;
+}
+.card{
+    width: 50%;
+    margin-bottom: 4%;
 }
 }
 

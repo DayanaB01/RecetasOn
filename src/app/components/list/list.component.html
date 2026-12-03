@@ -1,38 +1,168 @@
 <div class="contenedor">
-    <!-- <div class="boxNav">
-        <app-banner-nav></app-banner-nav>
-    </div> -->
+    <div class="navList">
+        <button (click)="breakInfo()">Desayunos</button>
+        <button (click)="lunchInfo()">Almuerzos</button>
+        <button (click)="dinnerInfo()">Cenas</button>
+        <button (click)="sweetInfo()">Postres</button>
+        <button (click)="heathlyInfo()">Saludables</button>
+    </div>
     <div class="btnCrear">
         <button type="button" (click)="openReceta()">Nueva receta</button>
     </div>
     <div class="listas">
-        <div class="receta" *ngFor="let place of places">    
-            <div class="info">
-                <mat-card appearance="outlined">
-                    <div class="img">
-                        <img mat-card-md-image src="../../../assets/imagenes/balanced-diet.png"  alt="Image of food">
-                    </div>
-                    <div class="cardContenedor">
-                        <mat-card-header>
-                            <mat-card-title>{{place.title}}</mat-card-title>
-                          </mat-card-header>
-                          <mat-card-content>                        
+  
+        <div class="breakList" *ngIf="isBreak" >
+            <div class="receta" *ngFor="let i of food">    
+                <div class="info">
+                    <mat-card appearance="outlined">
+                        <div class="img">
+                            <img mat-card-md-image src="../../../assets/imagenes/balanced-diet.png"  alt="Image of food">
+                        </div>
+                        <div class="cardContenedor">
+                            <mat-card-header>
+                             <mat-card-title>{{i.title}}</mat-card-title>
+                            </mat-card-header>
+                            <mat-card-content>                        
                               <ul>
-                                  <li> INGREDIENTES: {{place.ingredients}}</li>
-                                  <li>PREPARACIÓN: {{place.process}} </li>
+                                  <li> INGREDIENTES: {{i.ingredients}}</li>
+                                  <li>PREPARACIÓN: {{i.process}} </li>
                               </ul>
                             </mat-card-content>
-                          <mat-card-actions align="start">
-                             <button mat-button (click)="openEdit(place)">Editar</button>
-                            <button mat-button (click)="onClickDelete(place)">Eliminar</button>
-                          </mat-card-actions>
-                    </div>
-                  </mat-card>
+                            <mat-card-actions align="start">
+                                <button mat-button (click)="openEdit(i)">Editar</button>
+                                <button mat-button (click)="onClickDelete(i)">Eliminar</button>
+                            </mat-card-actions>
+                        </div>
+                    </mat-card>
+                </div>
+                <mat-card-actions>
+                    <button mat-button (click)="detalleCompleta(i)">Ver receta completa</button>
+                </mat-card-actions>
             </div>
-            <mat-card-actions>
-                <button mat-button (click)="detalleCompleta(place)">Ver receta completa</button>
-            </mat-card-actions>
         </div>
+
+        <div class="launchList" *ngIf="isLunch">   
+            <div class="lunch" *ngFor="let a of food">    
+                <div class="info">
+                    <mat-card appearance="outlined">
+                        <div class="img">
+                            <img mat-card-md-image src="../../../assets/imagenes/balanced-diet.png"  alt="Image of food">
+                        </div>
+                        <div class="cardContenedor">
+                            <mat-card-header>
+                                <mat-card-title>{{a.title}}</mat-card-title>
+                            </mat-card-header>
+                            <mat-card-content>                        
+                              <ul>
+                                  <li> INGREDIENTES: {{a.ingredients}}</li>
+                                  <li>PREPARACIÓN: {{a.process}} </li>
+                              </ul>
+                            </mat-card-content>
+                            <mat-card-actions align="start">
+                                <button mat-button (click)="openEdit(a)">Editar</button>
+                                <button mat-button (click)="onClickDelete(a)">Eliminar</button>
+                            </mat-card-actions>
+                        </div>
+                    </mat-card>
+                </div>
+                <mat-card-actions>
+                    <button mat-button (click)="detalleCompleta(a)">Ver receta completa</button>
+                </mat-card-actions>   
+            </div>
+        </div>
+
+        <div class="dinnerList" *ngIf="isDinner">
+            <div class="receta" *ngFor="let i of food">    
+                <div class="info">
+                    <mat-card appearance="outlined">
+                        <div class="img">
+                            <img mat-card-md-image src="../../../assets/imagenes/balanced-diet.png"  alt="Image of food">
+                        </div>
+                        <div class="cardContenedor">
+                            <mat-card-header>
+                                <mat-card-title>{{i.title}}</mat-card-title>
+                            </mat-card-header>
+                            <mat-card-content>                        
+                              <ul>
+                                  <li> INGREDIENTES: {{i.ingredients}}</li>
+                                  <li>PREPARACIÓN: {{i.process}} </li>
+                              </ul>
+                            </mat-card-content>
+                            <mat-card-actions align="start">
+                                <button mat-button (click)="openEdit(i)">Editar</button>
+                                <button mat-button (click)="onClickDelete(i)">Eliminar</button>
+                            </mat-card-actions>
+                        </div>
+                    </mat-card>
+                </div>
+                <mat-card-actions>
+                    <button mat-button (click)="detalleCompleta(i)">Ver receta completa</button>
+                </mat-card-actions>
+            </div>
+        </div>
+      
+        <div class="postresList" *ngIf="isSweet">
+            <div class="receta" *ngFor="let i of food">    
+                <div class="info">
+                    <mat-card appearance="outlined">
+                        <div class="img">
+                            <img mat-card-md-image src="../../../assets/imagenes/balanced-diet.png"  alt="Image of food">
+                        </div>
+                        <div class="cardContenedor">
+                            <mat-card-header>
+                                <mat-card-title>{{i.title}}</mat-card-title>
+                            </mat-card-header>
+                            <mat-card-content>                        
+                              <ul>
+                                  <li> INGREDIENTES: {{i.ingredients}}</li>
+                                  <li>PREPARACIÓN: {{i.process}} </li>
+                              </ul>
+                            </mat-card-content>
+                            <mat-card-actions align="start">
+                                <button mat-button (click)="openEdit(i)">Editar</button>
+                                <button mat-button (click)="onClickDelete(i)">Eliminar</button>
+                            </mat-card-actions>
+                        </div>
+                    </mat-card>
+                </div>
+                <mat-card-actions>
+                    <button mat-button (click)="detalleCompleta(i)">Ver receta completa</button>
+                </mat-card-actions>
+            </div>
+        </div>
+
+        <div class="heatlyList" *ngIf="isHeathly">
+            <div class="receta" *ngFor="let a of food">    
+                <div class="info">
+                    <mat-card appearance="outlined">
+                        <div class="img">
+                            <img mat-card-md-image src="../../../assets/imagenes/balanced-diet.png"  alt="Image of food">
+                        </div>
+                        <div class="cardContenedor">
+                            <mat-card-header>
+                                <mat-card-title>{{a.title}}</mat-card-title>
+                            </mat-card-header>
+                            <mat-card-content>                        
+                              <ul>
+                                  <li> INGREDIENTES: {{a.ingredients}}</li>
+                                  <li>PREPARACIÓN: {{a.process}} </li>
+                              </ul>
+                            </mat-card-content>
+                            <mat-card-actions align="start">
+                                <button mat-button (click)="openEdit(a)">Editar</button>
+                                <button mat-button (click)="onClickDelete(a)">Eliminar</button>
+                            </mat-card-actions>
+                        </div>
+                    </mat-card>
+                </div>
+                <mat-card-actions>
+                    <button mat-button (click)="detalleCompleta(a)">Ver receta completa</button>
+                </mat-card-actions>
+            </div>
+        </div>
+
+
+
     </div>
     <footer>
         <app-footer></app-footer>
