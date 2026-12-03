@@ -86,6 +86,36 @@ article, h5, p{
     font-size: x-large;
 }
 
+.topRecipes{
+    width: 100%;
+    height: stretch;
+}
+
+
+.recipeCards{
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+}
+
+.cardRecipe{
+    width: 40%;
+    height: max-content;
+    border-radius: 10px;
+    background-color: #F8F5EF;
+}
+
+.headerCard img{
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.bodyCard{
+    font-family: 'akaya';
+    width: 100%;
+}
+
 @media(max-width: 900px ){
 .imagenes span{
     font-size: xx-large;

@@ -15,6 +15,12 @@ export class InicioComponent {
     {titulo:'Postres',imagen: 'https://images.pexels.com/photos/1055271/pexels-photo-1055271.jpeg'},
     {titulo:'Saludables',imagen:'https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg?auto=compress&cs=tinysrgb&w=600'}];
 
+  recipeTop = [
+    {nombre:'Pasta cremosa con pollo', imagen:'https://images.pexels.com/photos/29039084/pexels-photo-29039084.jpeg',descripcion:'Almuerzo-Fácil'},
+    {nombre:'Pancakes de frutos rojos', imagen:'https://images.pexels.com/photos/9167870/pexels-photo-9167870.jpeg',descripcion:'Desayuno-Fácil'},
+    {nombre:'Pollo al horno con especias', imagen:'https://images.pexels.com/photos/18877581/pexels-photo-18877581.jpeg',descripcion:'Cena-Medio'},
+    {nombre:'Brownies de chocolate', imagen:'https://images.pexels.com/photos/37857738/pexels-photo-37857738.jpeg',descripcion:'Postre-Medio'},
+  ]
   ngOnInit(): void{
     
   }

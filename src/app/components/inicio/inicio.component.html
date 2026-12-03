@@ -26,6 +26,22 @@
         guardamos expresiones. </p> -->
 
   </div>
+
+  <section class="topRecipes">
+    <h3>Aqui encontrarás recetas como: </h3>
+    <div class="recipeCards">
+    <div class="cardRecipe" *ngFor="let i of recipeTop">
+      <div class="headerCard">
+        <img src="{{i.imagen}}" alt="">
+      </div>
+      <div class="bodyCard">
+        <h2>{{i.nombre}}</h2>
+        <span>{{i.descripcion}}</span>
+      </div>
+    </div>
+    </div>
+  </section>
+
   <section class="instructions">
     <article>
       <h5>¿QUÉ ES RECETAS ON?</h5>
