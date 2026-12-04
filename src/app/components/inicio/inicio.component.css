@@ -38,11 +38,7 @@ h1{
     font-family: 'akaya';
     color: brown;
 }
-.instructions{
-    height: 30rem;
-    display: grid;
-    grid-template-columns:repeat(3, 1fr);
-}
+
 .cardsIntro{
     margin-top: 5%;
 }
@@ -73,14 +69,14 @@ h1{
     border-radius: 10px;
     height: stretch;
 }
-article{
+.cardOne{
     /* border: 1px solid violet; */
     padding: 5%;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-article, h5, p{
+.cardOne, h5, p{
     font-family: 'akaya';
     font-size: x-large;
 }
@@ -125,6 +121,38 @@ article, h5, p{
 }
 .cardInfo{
     width: 70%;
+}
+
+.instructions{
+    padding: 4%;
+    font-family: 'akaya';
+    font-size: larger;
+}
+
+.cardsInstruction{
+    height: 25rem;
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 2%;
+    margin-top: 2%;
+}
+.cardOne{
+    border: 3px #c3beb4 solid;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #F8F5EF;
+}
+
+.circle{
+    background-color: #FF7A24;
+    border-radius: 100%;
+    width: 16%;
+    border: 2px #f4e6ca solid;
+}
+.title{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
 }
 
 @media(max-width: 900px ){
