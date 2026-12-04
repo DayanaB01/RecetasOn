@@ -1,8 +1,11 @@
 footer{
-    background: #FF7F27;
+    background: #2B2320;
     font-family: 'akaya';
     display: flex;
     justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    min-height: 100%;
 }
 ul li{
     list-style: none;

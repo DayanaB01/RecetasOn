@@ -22,7 +22,11 @@ margin-bottom: 1%;
     flex-direction: column;
 }
 
-h1,span{
+h1{
+    color: #FF7A24;
+    font-family: 'akaya';
+}
+span{
     color: #FF7A24;
     font-family: 'akaya';
     font-size: 24px;
