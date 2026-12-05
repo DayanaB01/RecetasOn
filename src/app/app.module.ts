@@ -30,6 +30,7 @@ import {MatCardModule} from '@angular/material/card';
 import {MatIconModule} from '@angular/material/icon';
 import { EditsRecipeComponent } from './components/edits-recipe/edits-recipe.component';
 import { EditsPostresComponent } from './components/edits-postres/edits-postres.component';
+import { RegistroComponent } from './components/registro/registro.component';
 
 @NgModule({
   declarations: [
@@ -47,7 +48,8 @@ import { EditsPostresComponent } from './components/edits-postres/edits-postres.
     RecetarioComponent,
     ModalRecetarioComponent,
     EditsRecipeComponent,
-    EditsPostresComponent
+    EditsPostresComponent,
+    RegistroComponent
   ],
   imports: [
     BrowserModule,
