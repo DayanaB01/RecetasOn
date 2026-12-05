@@ -3,6 +3,7 @@ import { MatDialog } from '@angular/material/dialog';
 import Place from 'src/app/interfaces/place.interface';
 import { ModalRecetarioComponent } from '../modal-recetario/modal-recetario.component';
 import { RecetarioService } from 'src/app/services/recetario.service';
+import Food from 'src/app/interfaces/food.interface';
 
 @Component({
   selector: 'app-recetario',
@@ -11,8 +12,8 @@ import { RecetarioService } from 'src/app/services/recetario.service';
 })
 export class RecetarioComponent {
   textoBuscar = '';
-  recetas: Place[];
-  a: Place[];
+  recetas: Food[];
+  a: Food[] = [];
 
   constructor( public dialog: MatDialog, private recetarioService: RecetarioService){
     this.recetas = [{
@@ -25,7 +26,7 @@ export class RecetarioComponent {
       description: 'comentario'
     }],
     this.a = [{
-          title: 'Prueba de sitio',
+      title: 'Prueba de sitio',
       ingredients: '321',
       process: '-3',
       autor: 'NN',
@@ -36,10 +37,32 @@ export class RecetarioComponent {
   }
 
   ngOnInit(): void{
-      this.recetarioService.getRecetas().subscribe(x=>{
-       this.recetas = x.filter((z)=> z.public == 'Publicar' );
-      this.a = this.recetas
+      this.recetarioService.getPublicBreak().subscribe(x=>{
+        this.recetas = x.filter((z)=> z.public == 'Publicar' );
+        this.a.push(this.recetas[0])
       })
+
+      this.recetarioService.getPublicDinner().subscribe(x=>{
+        this.recetas = x.filter((z)=> z.public == 'Publicar' );
+         this.a.push(this.recetas[0])
+      })
+
+      this.recetarioService.getPublicLunch().subscribe(x=>{
+        this.recetas = x.filter((z)=> z.public == 'Publicar' );
+         this.a.push(this.recetas[0])
+      })
+
+      this.recetarioService.getPublicHeathly().subscribe(x=>{
+        this.recetas = x.filter((z)=> z.public == 'Publicar' );
+         this.a.push(this.recetas[0])
+      })
+
+      this.recetarioService.getPublicSweet().subscribe(x=>{
+        this.recetas = x.filter((z)=> z.public == 'Publicar' );
+         this.a.push(this.recetas[0])
+      })
+
+  console.log("A: ", this.a, " Recetas: ", this.recetas)
   }
 
   openModal(info: any) {

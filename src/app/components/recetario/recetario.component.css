@@ -44,3 +44,20 @@ button a{
     text-decoration-line: none;
     color: #000000;
 }
+
+
+@media(max-width: 900px){
+.targetas{
+    display: flex;
+    flex-wrap: wrap;
+}
+.card{
+    width: 40%;
+}
+}
+
+@media(max-width: 600px){
+    .card{
+        width: 80%;
+    }
+}
