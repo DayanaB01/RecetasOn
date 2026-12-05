@@ -83,7 +83,10 @@ h1{
 
 .topRecipes{
     width: 100%;
-    height: stretch;
+    height: max-content;
+    margin-bottom: 2%;
+    text-align: center;
+    font-family: 'akaya';
 }
 
 
@@ -141,6 +144,7 @@ h1{
     text-align: center;
     border-radius: 10px;
     background-color: #F8F5EF;
+    height: 15rem;
 }
 
 .circle{
@@ -158,6 +162,10 @@ h1{
 @media(max-width: 900px ){
 .imagenes span{
     font-size: xx-large;
+}
+.topRecipes{
+    height: max-content;
+    margin-bottom: 2%;
 }
 }
 
@@ -177,5 +185,26 @@ h1{
     width: 50%;
     margin-bottom: 4%;
 }
+
+.recipeCards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.topRecipes{
+    height: max-content;
+}
+.cardsInstruction{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: max-content;
+    margin-bottom: 2%;
+}
+.cardOne{
+    height: max-content;
+    margin-bottom: 1%;
+}
+
 }
 
