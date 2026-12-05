@@ -1,0 +1,25 @@
+<section class="box">
+    <form action="" [formGroup]="formRegister" (ngSubmit)="onSubmit()">
+                <h4>REGISTRO</h4>
+                <label>
+                    USUARIO:
+                    <input type="text" class="form-control" formControlName="usuario" />
+                </label>
+                <label>
+                    CORREO:
+                    <input mat-input type="email" formControlName="correo" required />
+                </label>
+                <label>
+                    CONTRASEÑA:
+                    <input type="password" />
+                </label>
+                <label>
+                    CONFIRMAR CONTRASEÑA:
+                    <input type="password" class="form-control" formControlName="password" />
+                </label>
+                <div class="alert" *ngIf="alerta">
+                    <span>{{msg}}</span>
+                </div>
+                <button type="submit">REGISTRAR</button>
+    </form>
+</section>
